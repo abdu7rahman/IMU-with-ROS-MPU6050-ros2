@@ -26,7 +26,7 @@ imu_ros2/               ament_python package — host-side subscriber + launch
 ## Build the firmware
 
 Install [micro_ros_arduino](https://github.com/micro-ROS/micro_ros_arduino) for
-your ROS 2 distro, open `arduino/imu_microros/imu_microros.ino`, and flash.
+the target ROS 2 distro, open `arduino/imu_microros/imu_microros.ino`, and flash.
 Hold the board flat and still while it boots — the first two seconds average 200
 samples to find the gyro and accelerometer zero offsets.
 
@@ -94,11 +94,11 @@ Mega, so nothing in these sketches needs renumbering.
 > 5 V logic need level shifters, and feeding 5 V into a 3.3 V pin will damage the
 > board. Check each connection before powering up.
 
-### If you must stay on the Mega
+### Staying on the Mega
 
-Keep ROS 1 on that board, or bridge it: run a small serial protocol of your own
-between the Mega and a host-side ROS 2 node. That is more work than swapping the
-board, which is why the board swap is the recommendation here.
+Keep ROS 1 on that board, or bridge it with a small custom serial protocol
+between the Mega and a host-side ROS 2 node. That is more work than swapping
+the board, which is why the board swap is recommended.
 
 ## What changed from ROS 1
 
